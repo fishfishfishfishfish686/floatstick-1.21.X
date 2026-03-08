@@ -1,0 +1,37 @@
+{
+	"schemaVersion": 1,
+	"id": "floatstick",
+	"version": "${version}",
+	"name": "floatstick",
+	"description": "This mod make a stick that when you hit a entity with it, their gravity gets set to -1",
+	"authors": [
+		"Cooper Schmidt"
+	],
+	"contact": {
+		"homepage": "https://fabricmc.net/",
+		"sources": "https://github.com/FabricMC/fabric-example-mod"
+	},
+	"license": "MIT",
+	"icon": "assets/floatstick/icon.png",
+	"environment": "*",
+	"entrypoints": {
+		"main": [
+			"net.caseng.floatstick.Floatstick"
+		],
+		"fabric-datagen": [
+			"net.caseng.floatstick.FloatstickDataGenerator"
+		],
+		"client": [
+			"net.caseng.floatstick.FloatstickClient"
+		]
+	},
+	"mixins": [
+		"floatstick.mixins.json"
+	],
+	"depends": {
+		"fabricloader": ">=0.18.4",
+		"minecraft": "~1.21.11",
+		"java": ">=21",
+		"fabric-api": "*"
+	}
+}
